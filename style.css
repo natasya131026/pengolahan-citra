@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 1200px; padding: 16px; background: #f5f6f8; color: #222; }
+.bar { background: #fff; border-radius: 8px; padding: 12px; margin-bottom: 12px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+input[type=number] { width: 80px; }
+button { padding: 6px 14px; border: 0; border-radius: 6px; background: #2457c5; color: #fff; cursor: pointer; }
+#params { display: contents; }
+#rumus { width: 100%; margin: 0; font-family: monospace; color: #444; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-bottom: 12px; }
+main.histo { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+figure { margin: 0; background: #fff; border-radius: 8px; padding: 10px; overflow: auto; }
+figcaption { font-weight: 600; margin-bottom: 6px; }
+canvas { max-width: 100%; display: block; }
+@media (max-width: 480px) { main.histo { grid-template-columns: 1fr; } }

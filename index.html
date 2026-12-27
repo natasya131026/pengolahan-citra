@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplikasi Pengolahan Citra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Aplikasi Pengolahan Citra</h1>
+<section class="bar">
+  <label>Citra A <input type="file" id="fA" accept="image/*"></label>
+  <label>Citra B (untuk operasi dua citra) <input type="file" id="fB" accept="image/*"></label>
+</section>
+<section class="bar">
+  <label>Kategori <select id="grup"></select></label>
+  <label>Operasi <select id="op"></select></label>
+  <span id="params"></span>
+  <button id="run">Proses</button>
+  <button id="pakai">Jadikan hasil sebagai A</button>
+  <button id="unduh">Unduh hasil</button>
+  <p id="rumus"></p>
+</section>
+<main>
+  <figure><figcaption>Citra A</figcaption><canvas id="cA" width="0"></canvas></figure>
+  <figure><figcaption>Citra B</figcaption><canvas id="cB" width="0"></canvas></figure>
+  <figure><figcaption>Hasil</figcaption><canvas id="cC" width="0"></canvas><small id="info"></small></figure>
+</main>
+<section class="bar">
+  <label>Histogram <select id="mode"><option value="gray">Grayscale</option><option value="rgb">RGB</option></select></label>
+  <label><input type="checkbox" id="norm"> Normalisasi</label>
+</section>
+<main class="histo">
+  <figure><figcaption>Histogram Citra A</figcaption><canvas id="hA" width="560" height="160"></canvas></figure>
+  <figure><figcaption>Histogram Hasil</figcaption><canvas id="hC" width="560" height="160"></canvas></figure>
+</main>
+<script src="proses.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
